@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sarvamai
+python-dotenv
+supabase
+sqlalchemy
+psycopg2-binary
+pydantic
+apscheduler
+python-multipart
